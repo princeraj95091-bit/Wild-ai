@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">Wild AI</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_history">History</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="preview_mode_badge">Sample Mode</string>
+    <string name="preview_mode_banner">Sample preview responses · Enable Firebase to connect live Gemini AI</string>
+    <string name="preview_reply_caption">Sample preview · Requires Firebase AI</string>
+
+    <string name="chat_new">New chat</string>
+    <string name="chat_input_hint">Ask Wild anything…</string>
+    <string name="chat_attach_photo">Attach photo</string>
+    <string name="chat_voice_input">Voice input</string>
+    <string name="chat_send">Send message</string>
+    <string name="chat_stop">Stop generating</string>
+    <string name="chat_remove_photo">Remove photo</string>
+    <string name="chat_copy">Copy</string>
+    <string name="chat_speak">Read aloud</string>
+    <string name="chat_stop_speak">Stop reading</string>
+    <string name="chat_star">Star message</string>
+    <string name="chat_regenerate">Regenerate</string>
+    <string name="chat_copied">Copied to clipboard</string>
+    <string name="chat_voice_unavailable">Voice input is not available on this device</string>
+    <string name="chat_hero_subtitle">Your personal thinking space, right on your device.</string>
+    <string name="chat_starters_label">Quick starters</string>
+    <string name="chat_thinking">Drafting preview…</string>
+    <string name="chat_choose_persona">Choose persona</string>
+
+    <string name="history_title">Conversations</string>
+    <string name="history_search_hint">Search chats…</string>
+    <string name="history_filter_all">All</string>
+    <string name="history_filter_pinned">Pinned</string>
+    <string name="history_filter_starred">Starred</string>
+    <string name="history_empty_title">No conversations yet</string>
+    <string name="history_empty_body">Start a chat with Wild AI to keep your ideas, drafts, and plans organized here.</string>
+    <string name="history_pin">Pin</string>
+    <string name="history_unpin">Unpin</string>
+    <string name="history_rename">Rename</string>
+    <string name="history_delete">Delete</string>
+    <string name="history_share">Share</string>
+    <string name="history_delete_title">Delete conversation?</string>
+    <string name="history_delete_message">This removes all messages in this thread from your device.</string>
+
+    <string name="studio_title">Studio</string>
+    <string name="studio_tab_memories">Memories</string>
+    <string name="studio_tab_prompts">Prompts</string>
+    <string name="studio_add_memory">Add memory</string>
+    <string name="studio_add_prompt">New prompt</string>
+    <string name="studio_memories_empty_title">Teach Wild about you</string>
+    <string name="studio_memories_empty_body">Save preferences, goals, or routines. Enabled memories are included in every chat context.</string>
+    <string name="studio_memory_hint">Example: Keep answers crisp with bullet points</string>
+    <string name="studio_prompt_title_hint">Short title</string>
+    <string name="studio_prompt_body_hint">Write the prompt you want to reuse…</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_profile_label">Your name</string>
+    <string name="settings_profile_hint">How should Wild greet you?</string>
+    <string name="settings_ai_status_title">AI Engine Status</string>
+    <string name="settings_ai_status_body">Currently running in offline Sample Preview mode because Firebase setup was declined. Live Gemini chat and multimodal AI in AI Studio Android apps require Firebase AI Logic.</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_default_persona">Default persona</string>
+    <string name="settings_voice">Voice &amp; Audio</string>
+    <string name="settings_auto_speak">Auto-read AI replies</string>
+    <string name="settings_speech_rate">Reading speed</string>
+    <string name="settings_data">Your local data</string>
+    <string name="settings_export">Export all chats</string>
+    <string name="settings_clear_all">Clear all chats</string>
+    <string name="settings_clear_confirm_title">Clear all conversations?</string>
+    <string name="settings_clear_confirm_body">This permanently deletes every chat thread saved on this device. Your memories and prompts will stay.</string>
+
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_delete">Delete</string>
+</resources>

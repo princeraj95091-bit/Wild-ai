@@ -1,0 +1,6 @@
+{
+  "name": "Wild AI",
+  "description": "Your personal AI companion with live streaming chat, photo understanding, custom personas, saved memories, and cloud-synced conversations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
